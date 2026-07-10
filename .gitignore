@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python caching
+**/__pycache__/
+*.pyc
+
+# Local Database & Processed Data files (Ignore to prevent repo bloating)
+data/job_market.db
+data/processed_jobs.csv
+data/raw_jobs.csv
+data/analytics_output/
+
+# IDE settings
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+# Core pipeline
+pandas>=2.0.0
+Faker>=20.0.0
+SQLAlchemy>=2.0.0
+
+# Database drivers (install the one you need for production use)
+psycopg2-binary>=2.9.0      # PostgreSQL
+# PyMySQL>=1.1.0             # MySQL (uncomment if using MySQL)
+
+# Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# Optional: big-data analytics
+pyspark>=3.5.0
