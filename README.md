@@ -1,4 +1,4 @@
-# 📊 Smart Job Market Data Pipeline (Skill Demand Tracker)
+# Smart Job Market Data Pipeline (Skill Demand Tracker)
 
 An end-to-end data engineering pipeline that ingests job postings, cleans and
 enriches them, extracts in-demand skills via NLP-style keyword matching,
@@ -12,7 +12,7 @@ real data platform, not just a single script.
 
 ---
 
-## 🎯 Project Description
+## Project Description
 
 Modern hiring platforms need to answer questions like:
 
@@ -35,7 +35,7 @@ queried through both **SQL** and **PySpark**, then visualized in a
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
                 ┌──────────────┐
@@ -86,7 +86,7 @@ queried through both **SQL** and **PySpark**, then visualized in a
 
 ---
 
-## 🛠️ Tools Used
+## Tools Used
 
 | Layer | Tool |
 |---|---|
@@ -100,7 +100,7 @@ queried through both **SQL** and **PySpark**, then visualized in a
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 job-market-pipeline/
@@ -201,7 +201,7 @@ the sidebar to filter by role, location, skill, and experience level.
 
 ---
 
-## 📈 Sample Insights Produced
+## Sample Insights Produced
 
 - **Top in-demand skills**: SQL, Python, Scala, Excel and Statistics
   consistently rank highest across postings.
@@ -218,7 +218,7 @@ specific results.)
 
 ---
 
-## 🔮 Extending This Project
+## Extending This Project
 
 - Swap `extract/generate_data.py` for a real Kaggle "Data Science Job
   Postings" dataset loader or a live job-board API/scraper.
@@ -231,11 +231,3 @@ specific results.)
 
 ---
 
-## 📝 CV / Resume Description
-
-> **Smart Job Market Data Pipeline (Skill Demand Tracker)** — Designed and
-> built an end-to-end data pipeline (Python, SQL, PySpark, Streamlit) that
-> ingests job postings, extracts in-demand skills and seniority signals via
-> text processing, loads structured data into a relational database, and
-> visualizes market trends through an interactive dashboard with 5+ SQL
-> analytics reports.
