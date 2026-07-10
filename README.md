@@ -139,7 +139,7 @@ job-market-pipeline/
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### 1. Set up environment
 ```bash
@@ -198,23 +198,6 @@ streamlit run dashboard/app.py
 ```
 Open the URL Streamlit prints (typically `http://localhost:8501`) and use
 the sidebar to filter by role, location, skill, and experience level.
-
----
-
-## Sample Insights Produced
-
-- **Top in-demand skills**: SQL, Python, Scala, Excel and Statistics
-  consistently rank highest across postings.
-- **Highest-paying skills**: postings mentioning NLP, Machine Learning and
-  Deep Learning carry the highest average salaries.
-- **Seniority premium**: Senior-level postings pay roughly 1.8–2x
-  Junior-level postings across every role category.
-- **Remote work**: "Remote" consistently ranks among the top locations for
-  Data Engineer postings.
-
-(Exact numbers vary per run since the dataset is synthetically generated —
-see `data/analytics_output/*.csv` after running the pipeline for your
-specific results.)
 
 ---
 
